@@ -11,17 +11,20 @@ Argon, Carbon, Helium, Krypton, Neon, Osmium, Oxygen, Platinum, Beep, Digital, B
 
 The others are recordings from Freesound, taken from the ESC-50 collection (github.com/karolpiczak/ESC-50). They were trimmed, looped and made louder.
 
-- alarm clock.aif by hookhead, CC0: http://www.freesound.org/people/hookhead/sounds/13613/
 - alarm_clock_ringing_01.wav by joedeshon, CC-BY: http://www.freesound.org/people/joedeshon/sounds/78562/
 - alarmclock.mp3 by snowflakes, CC0: http://www.freesound.org/people/snowflakes/sounds/72195/
 - siren_med.wav by UncleSigmund, CC0: http://www.freesound.org/people/UncleSigmund/sounds/117120/
-- Siren 2.wav by Benboncan, CC-BY: http://www.freesound.org/people/Benboncan/sounds/67358/
-- traffic horns city nervous busy.wav by klankbeeld, CC-BY: http://www.freesound.org/people/klankbeeld/sounds/180156/
-- wedding vehicles by saphe, CC-BY: http://www.freesound.org/people/saphe/sounds/128465/
-- horn.wav by guitarguy1985, CC0: http://www.freesound.org/people/guitarguy1985/sounds/54086/
 - cutting_tree.wav by fkurz, CC0: http://www.freesound.org/people/fkurz/sounds/169127/
 - Vacuum Cleaner 02  - short  by Huminaatio, CC0: http://www.freesound.org/people/Huminaatio/sounds/159346/
 - babys crying.mp3 by winsx87, CC0: http://www.freesound.org/people/winsx87/sounds/152007/
 - brahma-rooster.wav by signorvaso, CC0: http://www.freesound.org/people/signorvaso/sounds/154957/
+
+Versions up to 3.5 also used:
+
+- alarm clock.aif by hookhead, CC0: http://www.freesound.org/people/hookhead/sounds/13613/
+- Siren 2.wav by Benboncan, CC-BY: http://www.freesound.org/people/Benboncan/sounds/67358/
+- traffic horns city nervous busy.wav by klankbeeld, CC-BY: http://www.freesound.org/people/klankbeeld/sounds/180156/
+- wedding vehicles by saphe, CC-BY: http://www.freesound.org/people/saphe/sounds/128465/
+- horn.wav by guitarguy1985, CC0: http://www.freesound.org/people/guitarguy1985/sounds/54086/
 
 The license of each recording is the one listed in ESC-50; its exact version is on the recording's Freesound page. The ESC-50 collection as a whole is Attribution-NonCommercial 3.0 (http://creativecommons.org/licenses/by-nc/3.0/), and this app is for personal, non-commercial use.

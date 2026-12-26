@@ -28,3 +28,12 @@ Versions up to 3.5 also used:
 - horn.wav by guitarguy1985, CC0: http://www.freesound.org/people/guitarguy1985/sounds/54086/
 
 The license of each recording is the one listed in ESC-50; its exact version is on the recording's Freesound page. The ESC-50 collection as a whole is Attribution-NonCommercial 3.0 (http://creativecommons.org/licenses/by-nc/3.0/), and this app is for personal, non-commercial use.
+
+## Other credits
+
+- Weather data by [Open-Meteo.com](https://open-meteo.com/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Rounded and shortened in the app. City names from [GeoNames](https://www.geonames.org/), CC BY 4.0.
+- Classical music: pieces in the public domain, played by a computer for this app. The Arabesque follows Keith OHara's score at the [Mutopia Project](https://www.mutopiaproject.org/), CC0.
+- Font: [Host Grotesk](https://github.com/Element-Type/HostGrotesk), copyright 2023 The Host Grotesk Project Authors, [SIL Open Font License 1.1](https://openfontlicense.org).
+- Android Jetpack by the Android Open Source Project, Kotlin and its coroutines by JetBrains, [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0).
+
+The full licenses are in the app, under Settings, Credits.

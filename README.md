@@ -24,6 +24,4 @@ The others are recordings from Freesound, taken from the ESC-50 collection (gith
 - babys crying.mp3 by winsx87, CC0: http://www.freesound.org/people/winsx87/sounds/152007/
 - brahma-rooster.wav by signorvaso, CC0: http://www.freesound.org/people/signorvaso/sounds/154957/
 
-CC0: https://creativecommons.org/publicdomain/zero/1.0/
-
-CC-BY: https://creativecommons.org/licenses/by/3.0/
+The license of each recording is the one listed in ESC-50; its exact version is on the recording's Freesound page. The ESC-50 collection as a whole is Attribution-NonCommercial 3.0 (http://creativecommons.org/licenses/by-nc/3.0/), and this app is for personal, non-commercial use.

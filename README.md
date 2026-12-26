@@ -4,3 +4,26 @@ The Sumrise app looks here for new versions.
 
 - `latest.json`: the newest version
 - `sumrise-<number>.apk`: the app itself
+
+## Sounds
+
+Argon, Carbon, Helium, Krypton, Neon, Osmium, Oxygen, Platinum, Beep, Digital, Buzzer and Classic are from the Android Open Source Project, Apache License 2.0. They were made louder.
+
+The others are recordings from Freesound, taken from the ESC-50 collection (github.com/karolpiczak/ESC-50). They were trimmed, looped and made louder.
+
+- alarm clock.aif by hookhead, CC0: http://www.freesound.org/people/hookhead/sounds/13613/
+- alarm_clock_ringing_01.wav by joedeshon, CC-BY: http://www.freesound.org/people/joedeshon/sounds/78562/
+- alarmclock.mp3 by snowflakes, CC0: http://www.freesound.org/people/snowflakes/sounds/72195/
+- siren_med.wav by UncleSigmund, CC0: http://www.freesound.org/people/UncleSigmund/sounds/117120/
+- Siren 2.wav by Benboncan, CC-BY: http://www.freesound.org/people/Benboncan/sounds/67358/
+- traffic horns city nervous busy.wav by klankbeeld, CC-BY: http://www.freesound.org/people/klankbeeld/sounds/180156/
+- wedding vehicles by saphe, CC-BY: http://www.freesound.org/people/saphe/sounds/128465/
+- horn.wav by guitarguy1985, CC0: http://www.freesound.org/people/guitarguy1985/sounds/54086/
+- cutting_tree.wav by fkurz, CC0: http://www.freesound.org/people/fkurz/sounds/169127/
+- Vacuum Cleaner 02  - short  by Huminaatio, CC0: http://www.freesound.org/people/Huminaatio/sounds/159346/
+- babys crying.mp3 by winsx87, CC0: http://www.freesound.org/people/winsx87/sounds/152007/
+- brahma-rooster.wav by signorvaso, CC0: http://www.freesound.org/people/signorvaso/sounds/154957/
+
+CC0: https://creativecommons.org/publicdomain/zero/1.0/
+
+CC-BY: https://creativecommons.org/licenses/by/3.0/

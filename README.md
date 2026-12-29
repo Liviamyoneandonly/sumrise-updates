@@ -31,6 +31,8 @@ The license of each recording is the one listed in ESC-50; its exact version is 
 
 ## Other credits
 
+- Getting coins by Koiroylers and the book opening by Soumages, on [Pixabay](https://pixabay.com/sound-effects/). The book is made shorter.
+- Pixel font: [Jersey 10](https://github.com/scfried/soft-type-jersey), [SIL Open Font License 1.1](https://openfontlicense.org).
 - Weather data by [Open-Meteo.com](https://open-meteo.com/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Rounded and shortened in the app. City names from [GeoNames](https://www.geonames.org/), CC BY 4.0.
 - Classical music: pieces in the public domain, played by a computer for this app. The Arabesque follows Keith OHara's score at the [Mutopia Project](https://www.mutopiaproject.org/), CC0.
 - Font: [Host Grotesk](https://github.com/Element-Type/HostGrotesk), copyright 2023 The Host Grotesk Project Authors, [SIL Open Font License 1.1](https://openfontlicense.org).
